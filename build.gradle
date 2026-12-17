@@ -27,7 +27,7 @@ sourceSets.main.resources {
 }
 
 repositories {
-    // Add here additional repositories if required by some of the dependencies below.
+    flatDir { dir 'libs' }
     maven {
         // CurseForge
         url "https://www.cursemaven.com"
@@ -161,8 +161,8 @@ dependencies {
 
 
     implementation "curse.maven:jei-238222:7420587"
-    // Placebo
-    implementation "curse.maven:placebo-283644:8463693"
+    // Heliolib
+    implementation 'local.mod:heliolib-1.0-1.21.1'
     // Bugs Catch!
     implementation "curse.maven:longwings-1277025:7997964"
     implementation "curse.maven:critters-and-companions-574913:8646976"

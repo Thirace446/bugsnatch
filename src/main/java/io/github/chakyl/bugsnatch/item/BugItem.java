@@ -1,8 +1,8 @@
 package io.github.chakyl.bugsnatch.item;
 
 
-import dev.shadowsoffire.placebo.reload.DynamicHolder;
-import dev.shadowsoffire.placebo.tabs.ITabFiller;
+import io.github.chakyl.heliolib.reload.DynamicHolder;
+import io.github.chakyl.heliolib.tabs.ITabFiller;
 import io.github.chakyl.bugsnatch.ModElements;
 import io.github.chakyl.bugsnatch.data.BugType;
 import io.github.chakyl.bugsnatch.data.BugTypeRegistry;

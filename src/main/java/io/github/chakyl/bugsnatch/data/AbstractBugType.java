@@ -1,6 +1,6 @@
 package io.github.chakyl.bugsnatch.data;
 
-import dev.shadowsoffire.placebo.codec.CodecProvider;
+import io.github.chakyl.heliolib.codec.CodecProvider;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.EntityType;
 

@@ -1,7 +1,7 @@
 package io.github.chakyl.bugsnatch;
 
-import dev.shadowsoffire.placebo.tabs.TabFillingRegistry;
 import io.github.chakyl.bugsnatch.data.BugTypeRegistry;
+import io.github.chakyl.heliolib.tabs.TabFillingRegistry;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;

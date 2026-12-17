@@ -1,7 +1,7 @@
 package io.github.chakyl.bugsnatch.data;
 
 import com.google.common.collect.ImmutableMap;
-import dev.shadowsoffire.placebo.reload.DynamicRegistry;
+import io.github.chakyl.heliolib.reload.DynamicRegistry;
 import io.github.chakyl.bugsnatch.Bugsnatch;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
@@ -18,7 +18,7 @@ public class BugTypeRegistry extends DynamicRegistry<BugType> {
     private Map<EntityType<?>, BugType> bugsByEntityType = new HashMap<>();
 
     public BugTypeRegistry() {
-        super(Bugsnatch.LOGGER, "bugs", true, false);
+        super(Bugsnatch.LOGGER, "bugsnatch/bugs", true, false);
     }
 
     @Override

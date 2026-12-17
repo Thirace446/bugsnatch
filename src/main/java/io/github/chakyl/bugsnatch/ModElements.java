@@ -1,8 +1,8 @@
 package io.github.chakyl.bugsnatch;
 
 
-import dev.shadowsoffire.placebo.registry.DeferredHelper;
-import dev.shadowsoffire.placebo.reload.DynamicHolder;
+import io.github.chakyl.heliolib.registry.DeferredHelper;
+import io.github.chakyl.heliolib.reload.DynamicHolder;
 import io.github.chakyl.bugsnatch.data.BugType;
 import io.github.chakyl.bugsnatch.data.BugTypeRegistry;
 import io.github.chakyl.bugsnatch.item.BugItem;

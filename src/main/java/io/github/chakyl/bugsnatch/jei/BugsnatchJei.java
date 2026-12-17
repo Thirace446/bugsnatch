@@ -1,6 +1,6 @@
 package io.github.chakyl.bugsnatch.jei;
 
-import dev.shadowsoffire.placebo.reload.DynamicHolder;
+import io.github.chakyl.heliolib.reload.DynamicHolder;
 import io.github.chakyl.bugsnatch.ModElements;
 import io.github.chakyl.bugsnatch.data.BugType;
 import io.github.chakyl.bugsnatch.item.BugItem;

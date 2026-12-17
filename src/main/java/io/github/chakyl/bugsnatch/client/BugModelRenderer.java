@@ -5,7 +5,7 @@ import com.mojang.blaze3d.vertex.ByteBufferBuilder;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 
-import dev.shadowsoffire.placebo.reload.DynamicHolder;
+import io.github.chakyl.heliolib.reload.DynamicHolder;
 import io.github.chakyl.bugsnatch.ModElements;
 import io.github.chakyl.bugsnatch.data.BugType;
 import io.github.chakyl.bugsnatch.item.BugItem;
